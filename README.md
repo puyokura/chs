@@ -9,7 +9,7 @@
 ## インストール
 
 ```bash
-go install github.com/username/chs@latest
+go install github.com/puyokura/chs@latest
 ```
 
 または、バイナリを直接ダウンロードしてください。
